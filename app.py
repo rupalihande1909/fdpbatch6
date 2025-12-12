@@ -76,7 +76,7 @@ def delete_contact(contact_id: int) -> None:
 
 def main() -> None:
 	"""Streamlit app main function."""
-	st.set_page_config(page_title="SQLite CRUD App", layout="wide")
+	st.set_page_config(page_title="Streamlite SQL App", layout="wide")
 	st.title("SQLite CRUD — Streamlit Demo")
 
 	# Ensure DB and table exist on startup
@@ -168,4 +168,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+
 	main()
